@@ -1,0 +1,5 @@
+cluster,total_listings,average_price,median_price,minimum_price,maximum_price,average_amenities,average_rating,average_capacity,market_share,dominant_location,dominant_room_type,segment
+0,5907,213.42,214.31,18.11,535.9,36.42,4.71,3.9,46.84,Eixample,Entire home/apt,Premium
+1,4576,122.45,90.0,12.81,1900.0,18.83,4.66,2.31,36.29,Eixample,Private room,Budget
+2,377,146.73,108.41,18.73,4463.0,23.33,2.66,3.14,2.99,Eixample,Entire home/apt,Standard
+3,1750,753.87,467.82,94.25,11245.03,34.34,4.7,8.09,13.88,Eixample,Entire home/apt,High-End
